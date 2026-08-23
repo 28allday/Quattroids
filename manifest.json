@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "nosignal.quattroids",
+  "name": "Quattroids",
+  "version": "0.1.0",
+  "author": "Gavin Nugent",
+  "license": "MIT",
+  "description": "A vector-wireframe arcade shooter for omarchy-shell. Rocks that split, a saucer that aims, hyperspace that kills you one time in four, and a high score table with three-letter initials. Drawn in your live theme colours, so it recolours when your desktop does. Summon with: omarchy-shell shell toggle nosignal.quattroids",
+  "kinds": [
+    "panel",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "panel": "Panel.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Quattroids",
+    "description": "Bar icon that toggles the Quattroids cabinet",
+    "category": "Fun",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "aliases": [
+      "quattroids",
+      "arcade",
+      "game",
+      "rocks"
+    ]
+  }
+}
