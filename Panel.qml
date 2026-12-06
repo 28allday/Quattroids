@@ -4,6 +4,7 @@ import Quickshell.Wayland
 import QtQuick
 import QtQuick.Window
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "game"
 
@@ -52,14 +53,14 @@ Item {
     // exactly that: rocks drifting over a file manager.
     function opaque(c) { return Qt.rgba(c.r, c.g, c.b, 1.0) }
 
-    property color background: root.opaque(Color.menu.background)
-    // The accent, not `Color.menu.border`. The menu border is a low-contrast
+    property color background: root.opaque(Commons.Color.menu.background)
+    // The accent, not `Commons.Color.menu.border`. The menu border is a low-contrast
     // colour meant to separate a popup from the desktop by a hair; at two
     // pixels around a dark play field it is invisible in practice. The accent
     // is the same colour the asteroids are drawn in and the same one Hyprland
     // outlines the focused window with, so the cabinet reads as a thing with
     // an edge.
-    property color border: root.opaque(Color.accent)
+    property color border: root.opaque(Commons.Color.accent)
     // Two pixels of accent, all four sides, whatever the theme says.
     //
     // NOT `Border.surfaceSpec("menu", ...)`, which is what this used first.
@@ -286,11 +287,11 @@ Item {
 
                     fontFamily: Style.fontFamily
 
-                    colBackground: root.opaque(Color.background)
-                    colForeground: Color.foreground
-                    colAccent: Color.accent
-                    colUrgent: Color.urgent
-                    colMuted: Color.muted
+                    colBackground: root.opaque(Commons.Color.background)
+                    colForeground: Commons.Color.foreground
+                    colAccent: Commons.Color.accent
+                    colUrgent: Commons.Color.urgent
+                    colMuted: Commons.Color.muted
 
                     scores: root.scores
                     soundEnabled: root.soundEnabled

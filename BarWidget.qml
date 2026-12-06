@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Bar icon for the Quattroids cabinet. Clicking runs the exact same IPC route
@@ -19,7 +20,7 @@ BarWidget {
         bar: root.bar
         text: "🪨"
         tooltipText: "Quattroids"
-        foreground: Color.accent
+        foreground: Commons.Color.accent
         fixedWidth: root.bar && root.bar.vertical ? -1 : Style.space(27)
         fixedHeight: root.bar && root.bar.vertical ? Style.space(26) : -1
         onPressed: function (b) {

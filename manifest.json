@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "nosignal.quattroids",
   "name": "Quattroids",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Gavin Nugent",
   "license": "MIT",
   "description": "A vector-wireframe arcade shooter for omarchy-shell. Rocks that split, a saucer that aims, hyperspace that kills you one time in four, and a high score table with three-letter initials. Drawn in your live theme colours, so it recolours when your desktop does. Summon with: omarchy-shell shell toggle nosignal.quattroids",
